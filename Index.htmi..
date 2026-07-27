@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gift For Nabiya ❤️</title>
+
+<style>
+body{
+margin:0;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+background:linear-gradient(135deg,#ff9a9e,#fad0c4);
+font-family:Arial,sans-serif;
+overflow:hidden;
+}
+
+.box{
+width:180px;
+height:180px;
+background:#ff4d6d;
+border-radius:15px;
+position:relative;
+cursor:pointer;
+box-shadow:0 10px 30px rgba(0,0,0,.3);
+transition:.5s;
+}
+
+.lid{
+position:absolute;
+width:180px;
+height:40px;
+background:#d90429;
+top:0;
+left:0;
+border-radius:15px 15px 0 0;
+transition:.6s;
+transform-origin:top;
+}
+
+.ribbon-v{
+position:absolute;
+width:20px;
+height:180px;
+background:white;
+left:80px;
+}
+
+.ribbon-h{
+position:absolute;
+width:180px;
+height:20px;
+background:white;
+top:80px;
+}
+
+.msg{
+display:none;
+position:absolute;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+background:white;
+padding:25px;
+border-radius:15px;
+text-align:center;
+width:300px;
+box-shadow:0 
